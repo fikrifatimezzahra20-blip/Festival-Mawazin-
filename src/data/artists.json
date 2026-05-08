@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Ed Sheeran",
+    "genre": "Pop",
+    "day": "19 June",
+    "stage": "OLM Souissi",
+    "hour": "20:30",
+    "bio": "Singer-songwriter known for acoustic pop hits."
+  },
+  {
+    "id": 2,
+    "name": "BTS",
+    "genre": "K-Pop",
+    "day": "20 June",
+    "stage": "OLM Souissi",
+    "hour": "21:00",
+    "bio": "Global K-pop group known for powerful performances and emotional songs."
+  },
+  {
+    "id": 3,
+    "name": "Adele",
+    "genre": "Pop",
+    "day": "21 June",
+    "stage": "Nahda",
+    "hour": "22:00",
+    "bio": "British singer famous for emotional ballads and strong voice."
+  },
+
+  {
+    "id": 4,
+    "name": "Norah Jones",
+    "genre": "Jazz",
+    "day": "22 June",
+    "stage": "Chellah",
+    "hour": "19:00",
+    "bio": "Jazz singer with soft and relaxing voice."
+  },
+  {
+    "id": 5,
+    "name": "Miles Davis Tribute",
+    "genre": "Jazz",
+    "day": "23 June",
+    "stage": "Théâtre Mohammed V",
+    "hour": "18:30",
+    "bio": "Jazz performance inspired by legendary Miles Davis."
+  },
+  {
+    "id": 6,
+    "name": "Coldplay",
+    "genre": "Rock",
+    "day": "24 June",
+    "stage": "OLM Souissi",
+    "hour": "21:30",
+    "bio": "British rock band known for emotional stadium shows."
+  },
+  {
+    "id": 7,
+    "name": "Imagine Dragons",
+    "genre": "Rock",
+    "day": "25 June",
+    "stage": "Nahda",
+    "hour": "22:00",
+    "bio": "Rock band with energetic and modern sound."
+  },
+  {
+    "id": 8,
+    "name": "Amr Diab",
+    "genre": "Arab-Pop",
+    "day": "26 June",
+    "stage": "Bouregreg",
+    "hour": "21:00",
+    "bio": "Arab pop star known as the father of Mediterranean music."
+  },
+  {
+    "id": 9,
+    "name": "Saad Lamjarred",
+    "genre": "Arab-Pop",
+    "day": "27 June",
+    "stage": "OLM Souissi",
+    "hour": "22:00",
+    "bio": "Moroccan pop singer with international hits."
+  },
+  {
+    "id": 10,
+    "name": "Dua Lipa",
+    "genre": "Pop",
+    "day": "20 June",
+    "stage": "Nahda",
+    "hour": "20:00",
+    "bio": "Pop star known for dance and disco-inspired hits."
+  }
+]
